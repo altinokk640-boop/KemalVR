@@ -1,0 +1,20 @@
+name: KemalVR
+options:
+  bundleIdPrefix: com.kemal
+targets:
+  KemalVR:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [Sources]
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Info.plist
+      properties:
+        NSCameraUsageDescription: Kamera VR görüntüsü ve el takibi için gerekli.
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationLandscapeRight]
